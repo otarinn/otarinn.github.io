@@ -1282,10 +1282,9 @@ window.addEventListener("load", function(){
       gs.onmouseenter = function(){ gs.style.transform = "scale(1.015)"; };
       gs.onmouseleave = function(){ gs.style.transform = "none"; };
     }
-    ["contextmenu","dragstart","selectstart","touchstart"].forEach(function(ev){
+    ["contextmenu","dragstart","selectstart"].forEach(function(ev){
       gs.addEventListener(ev, function(e){ e.preventDefault(); }, {passive:false});
     });
-    gs.addEventListener("touchmove", function(e){ e.preventDefault(); }, {passive:false});
   }
 
   // 灯箱里的图片也不许长按存
